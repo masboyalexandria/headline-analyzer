@@ -1,0 +1,776 @@
+{
+  "meta": {
+    "tool": "headline-analyzer",
+    "formulaVersion": "1.0",
+    "formula": "Length 20 + PowerWords 20 + Numbers 15 + Structure 15 + Sentiment 10 + Readability 10 + Specificity 10 - ClickbaitPenalty (max 20), floor 0",
+    "lexiconSizes": {
+      "powerWords": 91,
+      "positive": 42,
+      "negative": 44,
+      "vague": 28,
+      "clickbaitPhrases": 25,
+      "numberWords": 20
+    },
+    "deterministic": true,
+    "network": false,
+    "dependencies": 0
+  },
+  "summary": {
+    "count": 8,
+    "min": 29,
+    "max": 58,
+    "mean": 34.1,
+    "median": 31,
+    "byGrade": {
+      "A": 0,
+      "B": 0,
+      "C": 1,
+      "D": 0,
+      "F": 7
+    },
+    "top": [
+      {
+        "headline": "LLM becomes an Award Winning App & Site Designer",
+        "score": 58,
+        "grade": "C"
+      },
+      {
+        "headline": "pr-description-writer",
+        "score": 33,
+        "grade": "F"
+      },
+      {
+        "headline": "deep research team",
+        "score": 33,
+        "grade": "F"
+      }
+    ],
+    "bottom": [
+      {
+        "headline": "technical scanner",
+        "score": 29,
+        "grade": "F"
+      },
+      {
+        "headline": "readme generator",
+        "score": 29,
+        "grade": "F"
+      },
+      {
+        "headline": "humanize writing",
+        "score": 29,
+        "grade": "F"
+      }
+    ]
+  },
+  "results": [
+    {
+      "headline": "humanize writing",
+      "score": 29,
+      "grade": "F",
+      "factors": {
+        "length": {
+          "score": 6,
+          "max": 20,
+          "chars": 16,
+          "words": 2,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": -2
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 4,
+          "max": 10,
+          "fleschEase": -6.7,
+          "fkGrade": 14.7,
+          "avgWordLength": 7.5,
+          "syllables": 5,
+          "syllablesPerWord": 2.5
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ways to Use Humanize Writing",
+          "score": 53,
+          "grade": "D",
+          "deltaVsOriginal": 24
+        },
+        {
+          "kind": "question",
+          "text": "How Do You Use Humanize Writing?",
+          "score": 52,
+          "grade": "D",
+          "deltaVsOriginal": 23
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Humanize Writing Done: Humanize Writing",
+          "score": 59,
+          "grade": "C",
+          "deltaVsOriginal": 30
+        }
+      ]
+    },
+    {
+      "headline": "git-commit-writer",
+      "score": 31,
+      "grade": "F",
+      "factors": {
+        "length": {
+          "score": 6,
+          "max": 20,
+          "chars": 17,
+          "words": 3,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": -2
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 6,
+          "max": 10,
+          "fleschEase": 62.8,
+          "fkGrade": 5.2,
+          "avgWordLength": 5,
+          "syllables": 5,
+          "syllablesPerWord": 1.67
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ways to Use Git-commit-writer",
+          "score": 49,
+          "grade": "D",
+          "deltaVsOriginal": 18
+        },
+        {
+          "kind": "question",
+          "text": "How Do You Use Git-commit-writer?",
+          "score": 48,
+          "grade": "D",
+          "deltaVsOriginal": 17
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Git-commit-writer Done: Git-commit-writer",
+          "score": 65,
+          "grade": "C",
+          "deltaVsOriginal": 34
+        }
+      ]
+    },
+    {
+      "headline": "readme generator",
+      "score": 29,
+      "grade": "F",
+      "factors": {
+        "length": {
+          "score": 6,
+          "max": 20,
+          "chars": 16,
+          "words": 2,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": -2
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 4,
+          "max": 10,
+          "fleschEase": -6.7,
+          "fkGrade": 14.7,
+          "avgWordLength": 7.5,
+          "syllables": 5,
+          "syllablesPerWord": 2.5
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ways to Use Readme Generator",
+          "score": 53,
+          "grade": "D",
+          "deltaVsOriginal": 24
+        },
+        {
+          "kind": "question",
+          "text": "How Do You Use Readme Generator?",
+          "score": 52,
+          "grade": "D",
+          "deltaVsOriginal": 23
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Readme Generator Done: Readme Generator",
+          "score": 59,
+          "grade": "C",
+          "deltaVsOriginal": 30
+        }
+      ]
+    },
+    {
+      "headline": "env-doctor",
+      "score": 31,
+      "grade": "F",
+      "factors": {
+        "length": {
+          "score": 6,
+          "max": 20,
+          "chars": 10,
+          "words": 2,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": -2
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 6,
+          "max": 10,
+          "fleschEase": 77.9,
+          "fkGrade": 2.9,
+          "avgWordLength": 4.5,
+          "syllables": 3,
+          "syllablesPerWord": 1.5
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ways to Use Env-doctor",
+          "score": 41,
+          "grade": "D",
+          "deltaVsOriginal": 10
+        },
+        {
+          "kind": "question",
+          "text": "How Do You Use Env-doctor?",
+          "score": 40,
+          "grade": "D",
+          "deltaVsOriginal": 9
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Env-doctor Done: Env-doctor",
+          "score": 59,
+          "grade": "C",
+          "deltaVsOriginal": 28
+        }
+      ]
+    },
+    {
+      "headline": "pr-description-writer",
+      "score": 33,
+      "grade": "F",
+      "factors": {
+        "length": {
+          "score": 10,
+          "max": 20,
+          "chars": 21,
+          "words": 3,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": -2
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 4,
+          "max": 10,
+          "fleschEase": 34.6,
+          "fkGrade": 9.2,
+          "avgWordLength": 6.33,
+          "syllables": 6,
+          "syllablesPerWord": 2
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ways to Use Pr-description-writer",
+          "score": 53,
+          "grade": "D",
+          "deltaVsOriginal": 20
+        },
+        {
+          "kind": "question",
+          "text": "How Do You Use Pr-description-writer?",
+          "score": 52,
+          "grade": "D",
+          "deltaVsOriginal": 19
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Pr-description-writer Done: Pr-description-writer",
+          "score": 63,
+          "grade": "C",
+          "deltaVsOriginal": 30
+        }
+      ]
+    },
+    {
+      "headline": "deep research team",
+      "score": 33,
+      "grade": "F",
+      "factors": {
+        "length": {
+          "score": 6,
+          "max": 20,
+          "chars": 18,
+          "words": 3,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": -2
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 8,
+          "max": 10,
+          "fleschEase": 91,
+          "fkGrade": 1.3,
+          "avgWordLength": 5.33,
+          "syllables": 4,
+          "syllablesPerWord": 1.33
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ways to Use Deep Research Team",
+          "score": 45,
+          "grade": "D",
+          "deltaVsOriginal": 12
+        },
+        {
+          "kind": "question",
+          "text": "How Do You Use Deep Research Team?",
+          "score": 44,
+          "grade": "D",
+          "deltaVsOriginal": 11
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Deep Research Team Done: Deep Research Team",
+          "score": 61,
+          "grade": "C",
+          "deltaVsOriginal": 28
+        }
+      ]
+    },
+    {
+      "headline": "technical scanner",
+      "score": 29,
+      "grade": "F",
+      "factors": {
+        "length": {
+          "score": 6,
+          "max": 20,
+          "chars": 17,
+          "words": 2,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": -2
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 4,
+          "max": 10,
+          "fleschEase": -6.7,
+          "fkGrade": 14.7,
+          "avgWordLength": 8,
+          "syllables": 5,
+          "syllablesPerWord": 2.5
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ways to Use Technical Scanner",
+          "score": 53,
+          "grade": "D",
+          "deltaVsOriginal": 24
+        },
+        {
+          "kind": "question",
+          "text": "How Do You Use Technical Scanner?",
+          "score": 52,
+          "grade": "D",
+          "deltaVsOriginal": 23
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Technical Scanner Done: Technical Scanner",
+          "score": 59,
+          "grade": "C",
+          "deltaVsOriginal": 30
+        }
+      ]
+    },
+    {
+      "headline": "LLM becomes an Award Winning App & Site Designer",
+      "score": 58,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 48,
+          "words": 8,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 12,
+          "max": 20,
+          "found": [
+            "winning"
+          ],
+          "distinct": 1
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 8,
+          "max": 10,
+          "positive": [
+            "winning"
+          ],
+          "negative": [],
+          "flag": "positive-led"
+        },
+        "readability": {
+          "score": 8,
+          "max": 10,
+          "fleschEase": 50.7,
+          "fkGrade": 8.2,
+          "avgWordLength": 4.88,
+          "syllables": 14,
+          "syllablesPerWord": 1.75
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15.",
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: winning."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] LLM Becomes Award: Winning App Site Designer",
+          "score": 66,
+          "grade": "C",
+          "deltaVsOriginal": 8
+        },
+        {
+          "kind": "question",
+          "text": "Why LLM Becomes Award? Winning App Site Designer",
+          "score": 65,
+          "grade": "C",
+          "deltaVsOriginal": 7
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Winning App Site Designer: LLM Becomes Award",
+          "score": 64,
+          "grade": "C",
+          "deltaVsOriginal": 6
+        }
+      ]
+    }
+  ]
+}

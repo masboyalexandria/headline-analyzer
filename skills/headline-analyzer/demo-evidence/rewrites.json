@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "tool": "headline-analyzer",
+    "formulaVersion": "1.0",
+    "formula": "Length 20 + PowerWords 20 + Numbers 15 + Structure 15 + Sentiment 10 + Readability 10 + Specificity 10 - ClickbaitPenalty (max 20), floor 0",
+    "lexiconSizes": {
+      "powerWords": 91,
+      "positive": 42,
+      "negative": 44,
+      "vague": 28,
+      "clickbaitPhrases": 25,
+      "numberWords": 20
+    },
+    "deterministic": true,
+    "network": false,
+    "dependencies": 0
+  },
+  "source": "examples/rewrites.json (3 weakest of our 16 titles, rewritten with their own keywords only)",
+  "pairs": [
+    {
+      "before": "README Generator: A README People Actually Read",
+      "after": "README Generator: How Do You Write a README People Read?",
+      "note": "Dropped vague 'actually' (-2 specificity), added question structure after the colon, verb 'Write' from the generator's own job. No new claim, no invented number.",
+      "beforeScore": 51,
+      "beforeGrade": "D",
+      "afterScore": 72,
+      "afterGrade": "B",
+      "delta": 21,
+      "beforeFactors": {
+        "length": 20,
+        "powerWords": 4,
+        "numbers": 0,
+        "structure": 8,
+        "sentiment": 5,
+        "readability": 6,
+        "specificity": 8,
+        "clickbait": "-0"
+      },
+      "afterFactors": {
+        "length": 20,
+        "powerWords": 12,
+        "numbers": 0,
+        "structure": 15,
+        "sentiment": 5,
+        "readability": 10,
+        "specificity": 10,
+        "clickbait": "-0"
+      }
+    },
+    {
+      "before": "Code Review Pro: Blockers, Risks and Nits, Line by Line",
+      "after": "Code Review Pro: How Do You Find Blockers, Risks and Nits, Line by Line?",
+      "note": "Added power verb 'Find' (what the review does) and question structure. All-negative sentiment flag remains — blockers/risks/nits are the product's real subject, kept honestly.",
+      "beforeScore": 51,
+      "beforeGrade": "D",
+      "afterScore": 62,
+      "afterGrade": "C",
+      "delta": 11,
+      "beforeFactors": {
+        "length": 20,
+        "powerWords": 4,
+        "numbers": 0,
+        "structure": 8,
+        "sentiment": 3,
+        "readability": 6,
+        "specificity": 10,
+        "clickbait": "-0"
+      },
+      "afterFactors": {
+        "length": 16,
+        "powerWords": 12,
+        "numbers": 0,
+        "structure": 15,
+        "sentiment": 3,
+        "readability": 6,
+        "specificity": 10,
+        "clickbait": "-0"
+      }
+    },
+    {
+      "before": "Git Commit Writer: Conventional Commits from Your Diff",
+      "after": "Git Commit Writer: How Do You Write Conventional Commits from Your Diff?",
+      "note": "Verb 'Write' from 'Writer', question structure after the colon. Length moves 54 to 73 chars (sweet-spot edge), traded for structure + power-word gains.",
+      "beforeScore": 55,
+      "beforeGrade": "C",
+      "afterScore": 68,
+      "afterGrade": "C",
+      "delta": 13,
+      "beforeFactors": {
+        "length": 20,
+        "powerWords": 4,
+        "numbers": 0,
+        "structure": 8,
+        "sentiment": 5,
+        "readability": 8,
+        "specificity": 10,
+        "clickbait": "-0"
+      },
+      "afterFactors": {
+        "length": 16,
+        "powerWords": 12,
+        "numbers": 0,
+        "structure": 15,
+        "sentiment": 5,
+        "readability": 10,
+        "specificity": 10,
+        "clickbait": "-0"
+      }
+    }
+  ],
+  "meanDelta": 15
+}

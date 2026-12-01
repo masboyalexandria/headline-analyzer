@@ -1,0 +1,647 @@
+{
+  "meta": {
+    "tool": "headline-analyzer",
+    "formulaVersion": "1.0",
+    "formula": "Length 20 + PowerWords 20 + Numbers 15 + Structure 15 + Sentiment 10 + Readability 10 + Specificity 10 - ClickbaitPenalty (max 20), floor 0",
+    "lexiconSizes": {
+      "powerWords": 91,
+      "positive": 42,
+      "negative": 44,
+      "vague": 28,
+      "clickbaitPhrases": 25,
+      "numberWords": 20
+    },
+    "deterministic": true,
+    "network": false,
+    "dependencies": 0
+  },
+  "summary": {
+    "count": 6,
+    "min": 33,
+    "max": 77,
+    "mean": 59.8,
+    "median": 69.5,
+    "byGrade": {
+      "A": 0,
+      "B": 3,
+      "C": 1,
+      "D": 0,
+      "F": 2
+    },
+    "top": [
+      {
+        "headline": "How Do You Catch Secrets Before You Commit? A Ready Checklist",
+        "score": 77,
+        "grade": "B"
+      },
+      {
+        "headline": "Why Won't Your App Start? Find the Blocker in 3 Checks",
+        "score": 77,
+        "grade": "B"
+      },
+      {
+        "headline": "7 Proven Ways to Cut Your Page Load Time in Half",
+        "score": 75,
+        "grade": "B"
+      }
+    ],
+    "bottom": [
+      {
+        "headline": "Some Thoughts on Various Stuff and Things",
+        "score": 33,
+        "grade": "F"
+      },
+      {
+        "headline": "You Won't Believe This Shocking Trick to Fix Very Bad Things!!",
+        "score": 33,
+        "grade": "F"
+      },
+      {
+        "headline": "The Ultimate Complete Guide to Everything You Need",
+        "score": 64,
+        "grade": "C"
+      }
+    ]
+  },
+  "results": [
+    {
+      "headline": "7 Proven Ways to Cut Your Page Load Time in Half",
+      "score": 75,
+      "grade": "B",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 48,
+          "words": 11,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 20,
+          "max": 20,
+          "found": [
+            "proven",
+            "ways",
+            "time"
+          ],
+          "distinct": 3
+        },
+        "numbers": {
+          "score": 15,
+          "max": 15,
+          "digits": [
+            "7"
+          ],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 8,
+          "max": 10,
+          "positive": [
+            "proven"
+          ],
+          "negative": [],
+          "flag": "positive-led"
+        },
+        "readability": {
+          "score": 2,
+          "max": 10,
+          "fleschEase": 103.4,
+          "fkGrade": 1.6,
+          "avgWordLength": 3.45,
+          "syllables": 12,
+          "syllablesPerWord": 1.09
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15.",
+        "Improve readability (Flesch ease 103.4, avg word 3.45 chars): swap the longest words for shorter equivalents and keep one idea per headline.",
+        "Rebalance sentiment (positive-led). Pair one benefit word with one pain word (e.g. \"Catch Secrets Before You Commit\") instead of pure hype or pure negativity."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "7 Proven Ways Cut: Page Load Time Half",
+          "score": 79,
+          "grade": "B",
+          "deltaVsOriginal": 4
+        },
+        {
+          "kind": "question",
+          "text": "Why Proven Ways Cut? Page Load Time Half",
+          "score": 67,
+          "grade": "C",
+          "deltaVsOriginal": -8
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Page Load Time Half: Proven Ways Cut",
+          "score": 64,
+          "grade": "C",
+          "deltaVsOriginal": -11
+        }
+      ]
+    },
+    {
+      "headline": "You Won't Believe This Shocking Trick to Fix Very Bad Things!!",
+      "score": 33,
+      "grade": "F",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 62,
+          "words": 11,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 12,
+          "max": 20,
+          "found": [
+            "fix"
+          ],
+          "distinct": 1
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 7,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "won't",
+            "bad"
+          ],
+          "flag": "pain-led"
+        },
+        "readability": {
+          "score": 8,
+          "max": 10,
+          "fleschEase": 88,
+          "fkGrade": 3.7,
+          "avgWordLength": 4.45,
+          "syllables": 14,
+          "syllablesPerWord": 1.27
+        },
+        "specificity": {
+          "score": 6,
+          "max": 10,
+          "vagueFound": [
+            "very",
+            "things"
+          ]
+        },
+        "clickbait": {
+          "penalty": 20,
+          "found": [
+            "you won't believe",
+            "shocking"
+          ],
+          "exclamations": 2
+        }
+      },
+      "topFixes": [
+        "Remove clickbait phrasing (you won't believe; shocking) — it costs 8 points per phrase and burns trust. State the concrete payoff instead.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ways to Use Trick Fix Bad",
+          "score": 47,
+          "grade": "D",
+          "deltaVsOriginal": 14
+        },
+        {
+          "kind": "question",
+          "text": "How Do You Use Trick Fix Bad?",
+          "score": 50,
+          "grade": "D",
+          "deltaVsOriginal": 17
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Trick Fix Bad Done: Trick Fix Bad",
+          "score": 59,
+          "grade": "C",
+          "deltaVsOriginal": 26
+        }
+      ]
+    },
+    {
+      "headline": "Some Thoughts on Various Stuff and Things",
+      "score": 33,
+      "grade": "F",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 41,
+          "words": 7,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 2,
+          "max": 10,
+          "fleschEase": 103,
+          "fkGrade": 0.6,
+          "avgWordLength": 5,
+          "syllables": 8,
+          "syllablesPerWord": 1.14
+        },
+        "specificity": {
+          "score": 2,
+          "max": 10,
+          "vagueFound": [
+            "some",
+            "various",
+            "stuff",
+            "things"
+          ]
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ways to Use Thoughts",
+          "score": 41,
+          "grade": "D",
+          "deltaVsOriginal": 8
+        },
+        {
+          "kind": "question",
+          "text": "How Do You Use Thoughts?",
+          "score": 40,
+          "grade": "D",
+          "deltaVsOriginal": 7
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Thoughts Done: Thoughts",
+          "score": 49,
+          "grade": "D",
+          "deltaVsOriginal": 16
+        }
+      ]
+    },
+    {
+      "headline": "How Do You Catch Secrets Before You Commit? A Ready Checklist",
+      "score": 77,
+      "grade": "B",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 61,
+          "words": 11,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 20,
+          "max": 20,
+          "found": [
+            "catch",
+            "secrets",
+            "before",
+            "ready",
+            "checklist"
+          ],
+          "distinct": 5
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 7,
+          "max": 15,
+          "colon": false,
+          "questionMark": true,
+          "questionWordOpening": true
+        },
+        "sentiment": {
+          "score": 10,
+          "max": 10,
+          "positive": [
+            "ready"
+          ],
+          "negative": [
+            "secrets"
+          ],
+          "flag": "balanced (positive + negative/pain)"
+        },
+        "readability": {
+          "score": 10,
+          "max": 10,
+          "fleschEase": 72.6,
+          "fkGrade": 5.9,
+          "avgWordLength": 4.55,
+          "syllables": 16,
+          "syllablesPerWord": 1.45
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15.",
+        "Maintain: test this headline against one variant at a time and keep the winner — structure is already earning its points."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Catch Secrets Before: Commit Ready Checklist",
+          "score": 76,
+          "grade": "B",
+          "deltaVsOriginal": -1
+        },
+        {
+          "kind": "question",
+          "text": "Why Catch Secrets Before? Commit Ready Checklist",
+          "score": 75,
+          "grade": "B",
+          "deltaVsOriginal": -2
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Commit Ready Checklist: Catch Secrets Before",
+          "score": 74,
+          "grade": "B",
+          "deltaVsOriginal": -3
+        }
+      ]
+    },
+    {
+      "headline": "The Ultimate Complete Guide to Everything You Need",
+      "score": 64,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 50,
+          "words": 8,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 20,
+          "max": 20,
+          "found": [
+            "ultimate",
+            "complete",
+            "guide"
+          ],
+          "distinct": 3
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 0,
+          "max": 15,
+          "colon": false,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 8,
+          "max": 10,
+          "positive": [
+            "ultimate",
+            "complete"
+          ],
+          "negative": [],
+          "flag": "positive-led"
+        },
+        "readability": {
+          "score": 8,
+          "max": 10,
+          "fleschEase": 50.7,
+          "fkGrade": 8.2,
+          "avgWordLength": 5.38,
+          "syllables": 14,
+          "syllablesPerWord": 1.75
+        },
+        "specificity": {
+          "score": 8,
+          "max": 10,
+          "vagueFound": [
+            "everything"
+          ]
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15.",
+        "Rebalance sentiment (positive-led). Pair one benefit word with one pain word (e.g. \"Catch Secrets Before You Commit\") instead of pure hype or pure negativity."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Ultimate Complete Guide: Need",
+          "score": 72,
+          "grade": "B",
+          "deltaVsOriginal": 8
+        },
+        {
+          "kind": "question",
+          "text": "Why Ultimate Complete Guide? Need",
+          "score": 71,
+          "grade": "B",
+          "deltaVsOriginal": 7
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Need: Ultimate Complete Guide",
+          "score": 66,
+          "grade": "C",
+          "deltaVsOriginal": 2
+        }
+      ]
+    },
+    {
+      "headline": "Why Won't Your App Start? Find the Blocker in 3 Checks",
+      "score": 77,
+      "grade": "B",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 54,
+          "words": 11,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 16,
+          "max": 20,
+          "found": [
+            "start",
+            "find"
+          ],
+          "distinct": 2
+        },
+        "numbers": {
+          "score": 15,
+          "max": 15,
+          "digits": [
+            "3"
+          ],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 7,
+          "max": 15,
+          "colon": false,
+          "questionMark": true,
+          "questionWordOpening": true
+        },
+        "sentiment": {
+          "score": 7,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "won't",
+            "blocker"
+          ],
+          "flag": "pain-led"
+        },
+        "readability": {
+          "score": 2,
+          "max": 10,
+          "fleschEase": 103.4,
+          "fkGrade": 1.6,
+          "avgWordLength": 3.82,
+          "syllables": 12,
+          "syllablesPerWord": 1.09
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add structure: \"Topic: Outcome\" (colon, +8) or a genuine question (\"…?\", +7). Both together earn the full 15.",
+        "Improve readability (Flesch ease 103.4, avg word 3.82 chars): swap the longest words for shorter equivalents and keep one idea per headline.",
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: start, find."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "3 Won't App Start: Find Blocker Checks",
+          "score": 74,
+          "grade": "B",
+          "deltaVsOriginal": -3
+        },
+        {
+          "kind": "question",
+          "text": "Won't App Start: How Do You Find Blocker Checks?",
+          "score": 70,
+          "grade": "B",
+          "deltaVsOriginal": -7
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Find Blocker Checks: Won't App Start",
+          "score": 59,
+          "grade": "C",
+          "deltaVsOriginal": -18
+        }
+      ]
+    }
+  ]
+}

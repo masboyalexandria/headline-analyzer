@@ -1,0 +1,1531 @@
+{
+  "meta": {
+    "tool": "headline-analyzer",
+    "formulaVersion": "1.0",
+    "formula": "Length 20 + PowerWords 20 + Numbers 15 + Structure 15 + Sentiment 10 + Readability 10 + Specificity 10 - ClickbaitPenalty (max 20), floor 0",
+    "lexiconSizes": {
+      "powerWords": 91,
+      "positive": 42,
+      "negative": 44,
+      "vague": 28,
+      "clickbaitPhrases": 25,
+      "numberWords": 20
+    },
+    "deterministic": true,
+    "network": false,
+    "dependencies": 0
+  },
+  "summary": {
+    "count": 16,
+    "min": 51,
+    "max": 79,
+    "mean": 64.8,
+    "median": 66,
+    "byGrade": {
+      "A": 0,
+      "B": 4,
+      "C": 10,
+      "D": 2,
+      "F": 0
+    },
+    "top": [
+      {
+        "headline": "Yield Snapshot: Top 10 Conservative Stablecoin Pools",
+        "score": 79,
+        "grade": "B"
+      },
+      {
+        "headline": "Code Review Lite: Catch Secrets Before You Commit",
+        "score": 75,
+        "grade": "B"
+      },
+      {
+        "headline": "Competitor UX Teardown: Steal What Works, Skip What Doesn't",
+        "score": 71,
+        "grade": "B"
+      }
+    ],
+    "bottom": [
+      {
+        "headline": "README Generator: A README People Actually Read",
+        "score": 51,
+        "grade": "D"
+      },
+      {
+        "headline": "Code Review Pro: Blockers, Risks and Nits, Line by Line",
+        "score": 51,
+        "grade": "D"
+      },
+      {
+        "headline": "Git Commit Writer: Conventional Commits from Your Diff",
+        "score": 55,
+        "grade": "C"
+      }
+    ]
+  },
+  "results": [
+    {
+      "headline": "Airdrop Radar: Pre-Token DeFi Ranked by Implied Value",
+      "score": 65,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 53,
+          "words": 9,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 12,
+          "max": 20,
+          "found": [
+            "ranked"
+          ],
+          "distinct": 1
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 10,
+          "max": 10,
+          "fleschEase": 75.5,
+          "fkGrade": 5,
+          "avgWordLength": 4.89,
+          "syllables": 13,
+          "syllablesPerWord": 1.44
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: ranked.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Airdrop Radar: Pre-Token DeFi Ranked by Implied Value",
+          "score": 65,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Airdrop Radar: How Do You by Implied Value?",
+          "score": 60,
+          "grade": "C",
+          "deltaVsOriginal": -5
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Pre-Token DeFi Ranked by Implied Value: Airdrop Radar",
+          "score": 65,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Stablecoin Yield Scout: APY Ranker with Risk Flags",
+      "score": 57,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 50,
+          "words": 8,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 7,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "risk"
+          ],
+          "flag": "pain-led"
+        },
+        "readability": {
+          "score": 8,
+          "max": 10,
+          "fleschEase": 82.4,
+          "fkGrade": 3.8,
+          "avgWordLength": 5.25,
+          "syllables": 11,
+          "syllablesPerWord": 1.38
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Stablecoin Yield Scout: APY Ranker with Risk Flags",
+          "score": 57,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Why Stablecoin Yield Scout? APY Ranker with Risk Flags",
+          "score": 56,
+          "grade": "C",
+          "deltaVsOriginal": -1
+        },
+        {
+          "kind": "outcome-first",
+          "text": "APY Ranker with Risk Flags: Stablecoin Yield Scout",
+          "score": 57,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Yield Snapshot: Top 10 Conservative Stablecoin Pools",
+      "score": 79,
+      "grade": "B",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 52,
+          "words": 7,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 12,
+          "max": 20,
+          "found": [
+            "top"
+          ],
+          "distinct": 1
+        },
+        "numbers": {
+          "score": 15,
+          "max": 15,
+          "digits": [
+            "10"
+          ],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 8,
+          "max": 10,
+          "positive": [
+            "top"
+          ],
+          "negative": [],
+          "flag": "positive-led"
+        },
+        "readability": {
+          "score": 6,
+          "max": 10,
+          "fleschEase": 42.6,
+          "fkGrade": 9.1,
+          "avgWordLength": 6.43,
+          "syllables": 13,
+          "syllablesPerWord": 1.86
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: top.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points.",
+        "Improve readability (Flesch ease 42.6, avg word 6.43 chars): swap the longest words for shorter equivalents and keep one idea per headline."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "10 Conservative Stablecoin Pools: Yield Snapshot",
+          "score": 66,
+          "grade": "C",
+          "deltaVsOriginal": -13
+        },
+        {
+          "kind": "question",
+          "text": "Why Yield Snapshot? Top 10 Conservative Stablecoin Pools",
+          "score": 80,
+          "grade": "B",
+          "deltaVsOriginal": 1
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Top 10 Conservative Stablecoin Pools: Yield Snapshot",
+          "score": 79,
+          "grade": "B",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Landing Page Builder: Copy + Design in One File",
+      "score": 67,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 47,
+          "words": 8,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 10,
+          "max": 15,
+          "digits": [],
+          "numberWords": [
+            "one"
+          ]
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 10,
+          "max": 10,
+          "fleschEase": 61.2,
+          "fkGrade": 6.7,
+          "avgWordLength": 4.63,
+          "syllables": 13,
+          "syllablesPerWord": 1.63
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Landing Page Builder: Copy + Design in One File",
+          "score": 67,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Why Landing Page Builder? Copy + Design in One File",
+          "score": 66,
+          "grade": "C",
+          "deltaVsOriginal": -1
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Copy + Design in One File: Landing Page Builder",
+          "score": 67,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "SEO Fixer: Audit + Ready-to-Paste Fixes",
+      "score": 68,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 16,
+          "max": 20,
+          "chars": 39,
+          "words": 7,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 16,
+          "max": 20,
+          "found": [
+            "audit",
+            "ready"
+          ],
+          "distinct": 2
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 8,
+          "max": 10,
+          "positive": [
+            "ready"
+          ],
+          "negative": [],
+          "flag": "positive-led"
+        },
+        "readability": {
+          "score": 10,
+          "max": 10,
+          "fleschEase": 66.8,
+          "fkGrade": 5.7,
+          "avgWordLength": 4.29,
+          "syllables": 11,
+          "syllablesPerWord": 1.57
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points.",
+        "Lengthen to the 40–70 char sweet spot (now 39 chars / 7 words): add the outcome or audience after a colon instead of stopping at the topic."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] SEO Fixer: Audit + Ready-to-Paste Fixes",
+          "score": 72,
+          "grade": "B",
+          "deltaVsOriginal": 4
+        },
+        {
+          "kind": "question",
+          "text": "SEO Fixer: How Do You Audit Ready-to-Paste Fixes?",
+          "score": 79,
+          "grade": "B",
+          "deltaVsOriginal": 11
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Audit + Ready-to-Paste Fixes: SEO Fixer",
+          "score": 68,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Code Coach: Learn to Code by Building, Not Copying",
+      "score": 63,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 50,
+          "words": 9,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 12,
+          "max": 20,
+          "found": [
+            "learn"
+          ],
+          "distinct": 1
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 7,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "not"
+          ],
+          "flag": "pain-led"
+        },
+        "readability": {
+          "score": 6,
+          "max": 10,
+          "fleschEase": 94.3,
+          "fkGrade": 2.3,
+          "avgWordLength": 4.44,
+          "syllables": 11,
+          "syllablesPerWord": 1.22
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: learn.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Code Coach: Learn to Code by Building, Not Copying",
+          "score": 63,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Code Coach: How Do You Learn to Code by Building Not Copying?",
+          "score": 70,
+          "grade": "B",
+          "deltaVsOriginal": 7
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Learn to Code by Building, Not Copying: Code Coach",
+          "score": 63,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Competitor UX Teardown: Steal What Works, Skip What Doesn't",
+      "score": 71,
+      "grade": "B",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 59,
+          "words": 9,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 16,
+          "max": 20,
+          "found": [
+            "steal",
+            "skip"
+          ],
+          "distinct": 2
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 7,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "skip"
+          ],
+          "flag": "pain-led"
+        },
+        "readability": {
+          "score": 10,
+          "max": 10,
+          "fleschEase": 75.5,
+          "fkGrade": 5,
+          "avgWordLength": 5.33,
+          "syllables": 13,
+          "syllablesPerWord": 1.44
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points.",
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: steal, skip."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Competitor UX Teardown: Steal What Works, Skip What Doesn't",
+          "score": 71,
+          "grade": "B",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Competitor UX Teardown: How Do You Steal What Works Skip What Doesn't?",
+          "score": 76,
+          "grade": "B",
+          "deltaVsOriginal": 5
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Steal What Works, Skip What Doesn't: Competitor UX Teardown",
+          "score": 71,
+          "grade": "B",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "GEO Fixer: Get Cited by ChatGPT, Perplexity and AI Search",
+      "score": 65,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 57,
+          "words": 10,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 12,
+          "max": 20,
+          "found": [
+            "get"
+          ],
+          "distinct": 1
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 10,
+          "max": 10,
+          "fleschEase": 69.8,
+          "fkGrade": 6,
+          "avgWordLength": 4.6,
+          "syllables": 15,
+          "syllablesPerWord": 1.5
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: get.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] GEO Fixer: Get Cited by ChatGPT, Perplexity and AI Search",
+          "score": 65,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "GEO Fixer: How Do You Get Cited by ChatGPT Perplexity and AI Search?",
+          "score": 72,
+          "grade": "B",
+          "deltaVsOriginal": 7
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Get Cited by ChatGPT, Perplexity and AI Search: GEO Fixer",
+          "score": 65,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Code Review Lite: Catch Secrets Before You Commit",
+      "score": 75,
+      "grade": "B",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 49,
+          "words": 8,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 20,
+          "max": 20,
+          "found": [
+            "catch",
+            "secrets",
+            "before"
+          ],
+          "distinct": 3
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 7,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "secrets"
+          ],
+          "flag": "pain-led"
+        },
+        "readability": {
+          "score": 10,
+          "max": 10,
+          "fleschEase": 71.8,
+          "fkGrade": 5.2,
+          "avgWordLength": 5.13,
+          "syllables": 12,
+          "syllablesPerWord": 1.5
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points.",
+        "Rebalance sentiment (pain-led). Pair one benefit word with one pain word (e.g. \"Catch Secrets Before You Commit\") instead of pure hype or pure negativity."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Code Review Lite: Catch Secrets Before You Commit",
+          "score": 75,
+          "grade": "B",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Code Review Lite: How Do You Catch Secrets Before You Commit?",
+          "score": 80,
+          "grade": "B",
+          "deltaVsOriginal": 5
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Catch Secrets Before You Commit: Code Review Lite",
+          "score": 75,
+          "grade": "B",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Git Commit Writer: Conventional Commits from Your Diff",
+      "score": 55,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 54,
+          "words": 8,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 8,
+          "max": 10,
+          "fleschEase": 50.7,
+          "fkGrade": 8.2,
+          "avgWordLength": 5.75,
+          "syllables": 14,
+          "syllablesPerWord": 1.75
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Git Commit Writer: Conventional Commits from Your Diff",
+          "score": 55,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Why Git Commit Writer? Conventional Commits from Your Diff",
+          "score": 54,
+          "grade": "D",
+          "deltaVsOriginal": -1
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Conventional Commits from Your Diff: Git Commit Writer",
+          "score": 55,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Code Review Pro: Blockers, Risks and Nits, Line by Line",
+      "score": 51,
+      "grade": "D",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 55,
+          "words": 10,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 3,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "blockers",
+            "risks",
+            "nits"
+          ],
+          "flag": "all-negative (3+ negative, no positive)"
+        },
+        "readability": {
+          "score": 6,
+          "max": 10,
+          "fleschEase": 95.2,
+          "fkGrade": 2.5,
+          "avgWordLength": 4.3,
+          "syllables": 12,
+          "syllablesPerWord": 1.2
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Code Review Pro: Blockers, Risks and Nits, Line by Line",
+          "score": 51,
+          "grade": "D",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Why Code Review Pro? Blockers, Risks and Nits, Line by Line",
+          "score": 50,
+          "grade": "D",
+          "deltaVsOriginal": -1
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Blockers, Risks and Nits, Line by Line: Code Review Pro",
+          "score": 51,
+          "grade": "D",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "README Generator: A README People Actually Read",
+      "score": 51,
+      "grade": "D",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 47,
+          "words": 7,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 6,
+          "max": 10,
+          "fleschEase": 42.6,
+          "fkGrade": 9.1,
+          "avgWordLength": 5.71,
+          "syllables": 13,
+          "syllablesPerWord": 1.86
+        },
+        "specificity": {
+          "score": 8,
+          "max": 10,
+          "vagueFound": [
+            "actually"
+          ]
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] README Generator: README People Read",
+          "score": 55,
+          "grade": "C",
+          "deltaVsOriginal": 4
+        },
+        {
+          "kind": "question",
+          "text": "Why README Generator? README People Read",
+          "score": 54,
+          "grade": "D",
+          "deltaVsOriginal": 3
+        },
+        {
+          "kind": "outcome-first",
+          "text": "README People Read: README Generator",
+          "score": 49,
+          "grade": "D",
+          "deltaVsOriginal": -2
+        }
+      ]
+    },
+    {
+      "headline": "Voiceprint: Write Like You, Not Like an AI",
+      "score": 63,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 42,
+          "words": 8,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 12,
+          "max": 20,
+          "found": [
+            "write"
+          ],
+          "distinct": 1
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 7,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "not"
+          ],
+          "flag": "pain-led"
+        },
+        "readability": {
+          "score": 6,
+          "max": 10,
+          "fleschEase": 93,
+          "fkGrade": 2.3,
+          "avgWordLength": 4.13,
+          "syllables": 10,
+          "syllablesPerWord": 1.25
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: write.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Voiceprint: Write Like You, Not Like an AI",
+          "score": 63,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Voiceprint: How Do You Write Like You Not Like an AI?",
+          "score": 70,
+          "grade": "B",
+          "deltaVsOriginal": 7
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Write Like You, Not Like an AI: Voiceprint",
+          "score": 63,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Trade Journal Auditor: Find the Habits Costing You Money",
+      "score": 69,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 56,
+          "words": 9,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 16,
+          "max": 20,
+          "found": [
+            "find",
+            "money"
+          ],
+          "distinct": 2
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 7,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "costing"
+          ],
+          "flag": "pain-led"
+        },
+        "readability": {
+          "score": 8,
+          "max": 10,
+          "fleschEase": 56.7,
+          "fkGrade": 7.6,
+          "avgWordLength": 5.22,
+          "syllables": 15,
+          "syllablesPerWord": 1.67
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points.",
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: find, money."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Trade Journal Auditor: Find the Habits Costing You Money",
+          "score": 71,
+          "grade": "B",
+          "deltaVsOriginal": 2
+        },
+        {
+          "kind": "question",
+          "text": "Trade Journal Auditor: How Do You Find the Habits Costing You Money?",
+          "score": 78,
+          "grade": "B",
+          "deltaVsOriginal": 9
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Find the Habits Costing You Money: Trade Journal Auditor",
+          "score": 69,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Release Pack: Changelog, Version Bump and Notes in One Go",
+      "score": 67,
+      "grade": "C",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 57,
+          "words": 10,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 4,
+          "max": 20,
+          "found": [],
+          "distinct": 0
+        },
+        "numbers": {
+          "score": 10,
+          "max": 15,
+          "digits": [],
+          "numberWords": [
+            "one"
+          ]
+        },
+        "structure": {
+          "score": 8,
+          "max": 15,
+          "colon": true,
+          "questionMark": false,
+          "questionWordOpening": false
+        },
+        "sentiment": {
+          "score": 5,
+          "max": 10,
+          "positive": [],
+          "negative": [],
+          "flag": "neutral (no sentiment words)"
+        },
+        "readability": {
+          "score": 10,
+          "max": 10,
+          "fleschEase": 69.8,
+          "fkGrade": 6,
+          "avgWordLength": 4.6,
+          "syllables": 15,
+          "syllablesPerWord": 1.5
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: none.",
+        "Keep the colon, add a question form after it (\"…: How Do You …?\") to earn the question-structure points.",
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Release Pack: Changelog, Version Bump and Notes in One Go",
+          "score": 67,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        },
+        {
+          "kind": "question",
+          "text": "Why Release Pack? Changelog, Version Bump and Notes in One Go",
+          "score": 66,
+          "grade": "C",
+          "deltaVsOriginal": -1
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Changelog, Version Bump and Notes in One Go: Release Pack",
+          "score": 67,
+          "grade": "C",
+          "deltaVsOriginal": 0
+        }
+      ]
+    },
+    {
+      "headline": "Project Doctor: Why Won't Your App Start?",
+      "score": 70,
+      "grade": "B",
+      "factors": {
+        "length": {
+          "score": 20,
+          "max": 20,
+          "chars": 41,
+          "words": 7,
+          "sweetSpot": "40-70 chars",
+          "wordAdjustment": 0
+        },
+        "powerWords": {
+          "score": 12,
+          "max": 20,
+          "found": [
+            "start"
+          ],
+          "distinct": 1
+        },
+        "numbers": {
+          "score": 0,
+          "max": 15,
+          "digits": [],
+          "numberWords": []
+        },
+        "structure": {
+          "score": 15,
+          "max": 15,
+          "colon": true,
+          "questionMark": true,
+          "questionWordOpening": true
+        },
+        "sentiment": {
+          "score": 7,
+          "max": 10,
+          "positive": [],
+          "negative": [
+            "won't"
+          ],
+          "flag": "pain-led"
+        },
+        "readability": {
+          "score": 6,
+          "max": 10,
+          "fleschEase": 91,
+          "fkGrade": 2.3,
+          "avgWordLength": 4.57,
+          "syllables": 9,
+          "syllablesPerWord": 1.29
+        },
+        "specificity": {
+          "score": 10,
+          "max": 10,
+          "vagueFound": []
+        },
+        "clickbait": {
+          "penalty": 0,
+          "found": [],
+          "exclamations": 0
+        }
+      },
+      "topFixes": [
+        "Add a concrete number you can defend (count, %, time, price) — a digit scores 15, a number word 10. Use [X] as a placeholder until you have the real figure; never invent one.",
+        "Add 1–2 power words that fit the claim you can defend (e.g. proven, ready, exact, free — only if true). Found now: start.",
+        "Improve readability (Flesch ease 91, avg word 4.57 chars): swap the longest words for shorter equivalents and keep one idea per headline."
+      ],
+      "rewrites": [
+        {
+          "kind": "number-led",
+          "text": "[X] Project Doctor: Why Won't Your App Start",
+          "score": 66,
+          "grade": "C",
+          "deltaVsOriginal": -4
+        },
+        {
+          "kind": "question",
+          "text": "Why Project Doctor? Why Won't Your App Start",
+          "score": 62,
+          "grade": "C",
+          "deltaVsOriginal": -8
+        },
+        {
+          "kind": "outcome-first",
+          "text": "Why Won't Your App Start: Project Doctor",
+          "score": 66,
+          "grade": "C",
+          "deltaVsOriginal": -4
+        }
+      ]
+    }
+  ]
+}
